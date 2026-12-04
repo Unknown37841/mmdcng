@@ -1,275 +1,216 @@
-SUB#1 OK: 90/99 reachable, kept 5 (top_n=5): https://cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev/sub?token=860ca388e2deec1ac98301ff0a4311e6
-SUB#2 OK: 89/99 reachable, kept 5 (top_n=5): https://j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev/sub?token=a739ad9baeaf745fb150460d3d0ae437
-SUB#3 OK: 89/99 reachable, kept 5 (top_n=5): https://ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev/sub?token=8d0df1ebf7eac865ac73ec6625517caf
-SUB#4 OK: 95/99 reachable, kept 5 (top_n=5): https://f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev/sub?token=1198218197ee64985522675daf3735e9
-SUB#5 OK: 91/99 reachable, kept 5 (top_n=5): https://sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev/sub?token=af4dbac83877ac9ac529abe8e22b0bff
+SUB#1 DROPPED (fetch failed or no configs found): https://cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev/sub?token=860ca388e2deec1ac98301ff0a4311e6
+SUB#2 OK: 92/99 reachable, kept 5 (top_n=5): https://j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev/sub?token=a739ad9baeaf745fb150460d3d0ae437
+SUB#3 OK: 91/99 reachable, kept 5 (top_n=5): https://ns4t32a2zc38o0on-ghqgwsswrh4mqda.pages.dev/sub?token=8d0df1ebf7eac865ac73ec6625517caf
+SUB#4 OK: 89/99 reachable, kept 5 (top_n=5): https://f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev/sub?token=1198218197ee64985522675daf3735e9
+SUB#5 OK: 93/99 reachable, kept 5 (top_n=5): https://sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev/sub?token=af4dbac83877ac9ac529abe8e22b0bff
 SUB#6 DROPPED (fetch failed or no configs found): https://9wz2kxa4jttc4coawn5q6bh8w8prdfy2.4fw.workers.dev/sub?token=cdff20437ba7e7962720c22e576c5328
-SUB#7 OK: 98/99 reachable, kept 5 (top_n=5): https://vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev/sub?token=c1d3ac7b0c64d23aa3e0d1e26f83bc00
-SUB#8 OK: 92/99 reachable, kept 5 (top_n=5): https://mohammad38526.pages.dev/sub?token=6e81357c6086665250585fd54f3dfcff
+SUB#7 DROPPED (fetch failed or no configs found): https://vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev/sub?token=c1d3ac7b0c64d23aa3e0d1e26f83bc00
+SUB#8 DROPPED (fetch failed or no configs found): https://mohammad38526.pages.dev/sub?token=6e81357c6086665250585fd54f3dfcff
 SUB#9 DROPPED (all 99 configs unreachable): https://hdradfjhtgfdjsrt.pages.dev/sub?token=c924c9ffc95cdd965c3b522052e0095d
-SUB#10 OK: 90/99 reachable, kept 5 (top_n=5): https://ahmad99hoseini.pages.dev/sub?token=4d965d2b5f02ed28e4838c1c7488017b
-SUB#11 OK: 92/99 reachable, kept 5 (top_n=5): https://alireza48596.pages.dev/sub?token=c32a4f77171575b6d28499b21e13f3c8
-SUB#12 OK: 93/99 reachable, kept 5 (top_n=5): https://alphefedo7865.pages.dev/sub?token=135a5afdd6369eae37393e34aaa0a4ea
-SUB#13 OK: 91/99 reachable, kept 5 (top_n=5): https://mohammadhoseini4532.pages.dev/sub?token=f947737fcd8cea37c1e4f2ade4eead73
-SUB#14 OK: 92/99 reachable, kept 5 (top_n=5): https://pilot4f8f.pages.dev/sub?token=806601af7ac43d3f2dfa9386ce083cb0
-SUB#15 OK: 87/99 reachable, kept 5 (top_n=5): https://rezanoori4295.pages.dev/sub?token=b726fb6d32508b0b26d3956bc6164f4f
+SUB#10 OK: 88/99 reachable, kept 5 (top_n=5): https://ahmad99hoseini.pages.dev/sub?token=4d965d2b5f02ed28e4838c1c7488017b
+SUB#11 OK: 90/99 reachable, kept 5 (top_n=5): https://alireza48596.pages.dev/sub?token=c32a4f77171575b6d28499b21e13f3c8
+SUB#12 OK: 95/99 reachable, kept 5 (top_n=5): https://alphefedo7865.pages.dev/sub?token=135a5afdd6369eae37393e34aaa0a4ea
+SUB#13 OK: 96/99 reachable, kept 5 (top_n=5): https://mohammadhoseini4532.pages.dev/sub?token=f947737fcd8cea37c1e4f2ade4eead73
+SUB#14 OK: 94/99 reachable, kept 5 (top_n=5): https://pilot4f8f.pages.dev/sub?token=806601af7ac43d3f2dfa9386ce083cb0
+SUB#15 OK: 89/99 reachable, kept 5 (top_n=5): https://rezanoori4295.pages.dev/sub?token=b726fb6d32508b0b26d3956bc6164f4f
 
-Iran reachability (check-host.net): blocked=1, pass=183, unknown=74
-  104.16.153.139: pass (~87ms avg from Iran)
-  104.16.159.213: pass [solid] (~85ms avg from Iran)
-  104.16.218.189: pass (~84ms avg from Iran)
-  104.16.249.146: pass [solid] (~84ms avg from Iran)
-  104.17.100.118: pass (~86ms avg from Iran)
-  104.17.101.59: pass [solid] (~85ms avg from Iran)
-  104.17.108.15: pass (~85ms avg from Iran)
-  104.17.125.225: pass [solid] (~84ms avg from Iran)
-  104.17.132.144: pass [solid] (~85ms avg from Iran)
-  104.17.132.91: pass (~85ms avg from Iran)
-  104.17.137.161: pass (~83ms avg from Iran)
-  104.17.137.40: pass [solid] (~84ms avg from Iran)
-  104.17.137.77: pass (~82ms avg from Iran)
-  104.17.138.101: pass (~82ms avg from Iran)
-  104.17.138.198: pass [solid] (~85ms avg from Iran)
-  104.17.140.149: pass (~85ms avg from Iran)
-  104.17.140.16: pass [solid] (~84ms avg from Iran)
-  104.17.140.174: pass (~85ms avg from Iran)
-  104.17.140.195: pass (~85ms avg from Iran)
-  104.17.150.235: pass (~83ms avg from Iran)
-  104.17.159.215: pass (~83ms avg from Iran)
-  104.17.160.210: pass (~83ms avg from Iran)
-  104.17.163.93: pass (~87ms avg from Iran)
-  104.17.170.47: pass (~84ms avg from Iran)
-  104.17.173.71: pass (~85ms avg from Iran)
-  104.17.175.95: pass (~82ms avg from Iran)
-  104.17.180.88: pass (~83ms avg from Iran)
-  104.17.185.75: pass (~82ms avg from Iran)
-  104.17.20.177: pass (~84ms avg from Iran)
-  104.17.209.246: pass (~84ms avg from Iran)
-  104.17.21.63: pass (~85ms avg from Iran)
-  104.17.210.173: pass (~85ms avg from Iran)
-  104.17.212.10: pass (~84ms avg from Iran)
-  104.17.213.51: pass (~85ms avg from Iran)
-  104.17.217.215: pass (~83ms avg from Iran)
-  104.17.219.54: pass (~85ms avg from Iran)
-  104.17.223.124: pass (~87ms avg from Iran)
-  104.17.26.94: pass [solid] (~86ms avg from Iran)
-  104.17.48.146: pass (~84ms avg from Iran)
-  104.17.57.74: pass (~81ms avg from Iran)
-  104.17.58.197: pass (~81ms avg from Iran)
-  104.17.60.157: pass (~83ms avg from Iran)
-  104.17.60.88: pass (~84ms avg from Iran)
-  104.17.63.131: pass (~84ms avg from Iran)
-  104.17.63.222: pass (~84ms avg from Iran)
-  104.18.33.177: pass (~83ms avg from Iran)
-  104.18.35.153: pass (~84ms avg from Iran)
-  104.18.35.226: pass [solid] (~86ms avg from Iran)
-  104.18.35.75: pass (~85ms avg from Iran)
-  104.18.35.91: pass [solid] (~87ms avg from Iran)
-  104.18.38.140: pass (~85ms avg from Iran)
-  104.18.38.204: pass (~85ms avg from Iran)
-  104.18.39.129: pass (~83ms avg from Iran)
-  104.18.41.135: pass (~84ms avg from Iran)
-  104.18.41.195: pass (~84ms avg from Iran)
-  104.18.41.74: pass (~85ms avg from Iran)
-  104.18.42.207: pass (~83ms avg from Iran)
-  104.18.42.215: pass (~83ms avg from Iran)
-  104.18.42.229: pass (~85ms avg from Iran)
-  104.18.42.70: pass (~86ms avg from Iran)
-  104.18.42.82: pass (~82ms avg from Iran)
-  104.18.42.91: pass (~84ms avg from Iran)
-  104.18.45.127: pass (~81ms avg from Iran)
-  104.18.45.200: pass (~85ms avg from Iran)
-  104.18.47.122: pass (~84ms avg from Iran)
-  104.18.47.26: pass (~87ms avg from Iran)
-  104.18.47.99: pass (~86ms avg from Iran)
-  104.19.149.160: pass (~82ms avg from Iran)
-  104.19.168.103: pass (~84ms avg from Iran)
-  104.19.168.192: pass (~86ms avg from Iran)
-  104.19.168.2: pass (~84ms avg from Iran)
-  104.19.168.222: pass [solid] (~84ms avg from Iran)
-  104.19.168.97: pass [solid] (~85ms avg from Iran)
-  104.19.17.146: pass [solid] (~84ms avg from Iran)
-  104.19.17.82: pass (~83ms avg from Iran)
-  104.19.2.238: pass (~83ms avg from Iran)
-  104.19.2.240: pass (~83ms avg from Iran)
-  104.19.33.115: pass (~82ms avg from Iran)
-  104.19.34.16: pass [solid] (~86ms avg from Iran)
-  104.19.39.102: pass (~86ms avg from Iran)
-  104.19.39.141: pass [solid] (~85ms avg from Iran)
-  104.19.39.229: pass (~84ms avg from Iran)
-  104.19.39.29: pass (~83ms avg from Iran)
-  104.19.39.33: pass [solid] (~85ms avg from Iran)
-  104.19.42.11: pass [solid] (~84ms avg from Iran)
-  104.19.42.25: pass [solid] (~85ms avg from Iran)
-  104.19.42.46: pass (~80ms avg from Iran)
-  104.19.46.131: pass (~85ms avg from Iran)
-  104.19.46.159: pass (~87ms avg from Iran)
-  104.19.46.29: pass (~86ms avg from Iran)
-  104.19.49.92: pass [solid] (~84ms avg from Iran)
-  104.19.50.112: pass (~84ms avg from Iran)
-  104.19.50.173: pass (~82ms avg from Iran)
-  104.19.51.169: pass (~85ms avg from Iran)
-  104.19.54.129: pass (~81ms avg from Iran)
-  104.19.54.218: pass (~84ms avg from Iran)
-  104.19.57.118: pass (~84ms avg from Iran)
-  104.19.57.202: pass (~84ms avg from Iran)
-  104.19.57.219: pass (~83ms avg from Iran)
-  104.19.57.253: pass (~82ms avg from Iran)
-  104.19.59.47: pass (~83ms avg from Iran)
-  104.20.30.157: pass (~82ms avg from Iran)
-  104.20.30.178: pass [solid] (~83ms avg from Iran)
-  104.20.30.33: pass (~84ms avg from Iran)
-  104.20.30.82: pass (~84ms avg from Iran)
-  104.26.1.197: pass (~87ms avg from Iran)
-  104.26.4.214: pass (~82ms avg from Iran)
-  104.26.5.113: pass (~83ms avg from Iran)
-  104.26.6.46: pass [solid] (~86ms avg from Iran)
-  141.101.113.182: pass (~84ms avg from Iran)
-  141.101.113.255: pass (~84ms avg from Iran)
-  141.101.113.90: pass (~85ms avg from Iran)
-  162.159.138.235: pass (~84ms avg from Iran)
-  162.159.152.119: pass (~84ms avg from Iran)
-  162.159.152.204: pass (~82ms avg from Iran)
-  162.159.152.233: pass [solid] (~83ms avg from Iran)
-  162.159.152.97: pass [solid] (~85ms avg from Iran)
-  162.159.236.192: pass [solid] (~85ms avg from Iran)
-  162.159.236.50: pass [solid] (~84ms avg from Iran)
-  172.64.146.141: pass [solid] (~85ms avg from Iran)
-  172.64.146.40: pass (~82ms avg from Iran)
-  172.64.151.26: pass (~84ms avg from Iran)
-  172.64.153.205: pass (~84ms avg from Iran)
-  172.64.153.21: pass (~85ms avg from Iran)
-  172.64.153.62: pass (~83ms avg from Iran)
-  172.64.154.104: pass (~83ms avg from Iran)
-  172.64.154.132: pass (~84ms avg from Iran)
-  172.64.154.219: pass [solid] (~86ms avg from Iran)
-  172.64.156.165: pass [solid] (~85ms avg from Iran)
-  172.64.156.255: pass (~84ms avg from Iran)
-  172.64.159.105: pass [solid] (~82ms avg from Iran)
-  172.64.159.219: pass [solid] (~84ms avg from Iran)
-  172.64.159.53: pass (~83ms avg from Iran)
-  172.64.229.17: pass (~86ms avg from Iran)
-  172.64.229.47: pass (~85ms avg from Iran)
-  172.64.67.151: pass (~84ms avg from Iran)
-  172.64.83.112: pass (~85ms avg from Iran)
-  172.64.83.182: pass (~85ms avg from Iran)
-  172.64.83.199: pass (~81ms avg from Iran)
-  172.64.83.91: pass (~86ms avg from Iran)
-  172.66.0.157: pass [solid] (~84ms avg from Iran)
-  172.66.129.126: pass [solid] (~85ms avg from Iran)
-  172.66.129.139: pass (~85ms avg from Iran)
-  172.66.129.152: pass (~82ms avg from Iran)
-  172.66.129.154: pass (~84ms avg from Iran)
-  172.66.208.102: pass [solid] (~85ms avg from Iran)
-  172.66.208.179: pass (~84ms avg from Iran)
-  172.66.208.183: pass (~85ms avg from Iran)
-  172.66.208.184: pass (~84ms avg from Iran)
-  172.66.208.237: pass (~84ms avg from Iran)
-  172.66.208.242: pass (~84ms avg from Iran)
-  172.66.208.39: pass (~86ms avg from Iran)
-  172.66.214.208: pass (~85ms avg from Iran)
-  172.66.214.8: pass (~84ms avg from Iran)
-  172.67.154.208: pass (~78ms avg from Iran)
-  172.67.154.236: pass (~76ms avg from Iran)
-  172.67.154.51: pass [solid] (~77ms avg from Iran)
-  172.67.154.81: pass (~79ms avg from Iran)
-  172.67.154.86: pass (~78ms avg from Iran)
-  172.67.156.102: pass (~81ms avg from Iran)
-  172.67.156.132: pass (~77ms avg from Iran)
-  172.67.156.33: pass (~80ms avg from Iran)
-  172.67.156.57: pass [solid] (~79ms avg from Iran)
-  172.67.156.83: pass (~80ms avg from Iran)
-  172.67.163.58: pass (~85ms avg from Iran)
-  172.67.163.88: pass (~84ms avg from Iran)
-  172.67.251.172: pass (~84ms avg from Iran)
-  172.67.251.211: pass (~81ms avg from Iran)
-  172.67.251.240: pass (~84ms avg from Iran)
-  172.67.71.12: pass (~84ms avg from Iran)
-  172.67.71.50: pass [solid] (~84ms avg from Iran)
-  188.164.248.146: pass [solid] (~42ms avg from Iran)
-  188.164.248.155: pass (~39ms avg from Iran)
-  188.164.248.218: pass (~39ms avg from Iran)
-  8.35.211.116: pass [solid] (~84ms avg from Iran)
-  8.35.211.152: pass (~82ms avg from Iran)
-  8.35.211.239: pass (~85ms avg from Iran)
-  8.35.211.62: pass [solid] (~87ms avg from Iran)
-  8.39.125.164: pass (~82ms avg from Iran)
-  8.39.125.166: pass (~84ms avg from Iran)
-  8.39.125.168: pass [solid] (~85ms avg from Iran)
-  8.39.125.197: pass [solid] (~82ms avg from Iran)
+Iran reachability (check-host.net): pass=166, unknown=33
+  104.16.145.106: pass (~85ms avg from Iran)
+  104.16.145.205: pass (~83ms avg from Iran)
+  104.16.147.150: pass (~83ms avg from Iran)
+  104.16.148.163: pass (~82ms avg from Iran)
+  104.16.205.128: pass (~84ms avg from Iran)
+  104.16.205.181: pass [solid] (~83ms avg from Iran)
+  104.16.205.185: pass [solid] (~83ms avg from Iran)
+  104.16.205.229: pass [solid] (~86ms avg from Iran)
+  104.16.246.19: pass [solid] (~85ms avg from Iran)
+  104.16.246.201: pass (~85ms avg from Iran)
+  104.16.250.207: pass (~83ms avg from Iran)
+  104.16.250.245: pass (~82ms avg from Iran)
+  104.16.253.169: pass (~85ms avg from Iran)
+  104.17.107.234: pass [solid] (~85ms avg from Iran)
+  104.17.110.205: pass (~80ms avg from Iran)
+  104.17.111.208: pass [solid] (~86ms avg from Iran)
+  104.17.114.243: pass (~85ms avg from Iran)
+  104.17.123.236: pass [solid] (~86ms avg from Iran)
+  104.17.136.121: pass [solid] (~83ms avg from Iran)
+  104.17.136.162: pass [solid] (~85ms avg from Iran)
+  104.17.136.76: pass [solid] (~84ms avg from Iran)
+  104.17.138.154: pass (~84ms avg from Iran)
+  104.17.140.155: pass (~80ms avg from Iran)
+  104.17.140.161: pass [solid] (~83ms avg from Iran)
+  104.17.140.189: pass [solid] (~82ms avg from Iran)
+  104.17.140.42: pass (~84ms avg from Iran)
+  104.17.140.61: pass (~84ms avg from Iran)
+  104.17.140.82: pass (~84ms avg from Iran)
+  104.17.155.83: pass (~81ms avg from Iran)
+  104.17.17.163: pass (~84ms avg from Iran)
+  104.17.170.33: pass (~83ms avg from Iran)
+  104.17.175.155: pass [solid] (~85ms avg from Iran)
+  104.17.179.202: pass (~85ms avg from Iran)
+  104.17.180.184: pass (~84ms avg from Iran)
+  104.17.183.122: pass (~85ms avg from Iran)
+  104.17.189.114: pass (~85ms avg from Iran)
+  104.17.19.3: pass (~85ms avg from Iran)
+  104.17.208.44: pass (~83ms avg from Iran)
+  104.17.209.114: pass (~83ms avg from Iran)
+  104.17.215.143: pass (~85ms avg from Iran)
+  104.17.23.56: pass (~85ms avg from Iran)
+  104.17.28.251: pass (~84ms avg from Iran)
+  104.17.48.190: pass (~85ms avg from Iran)
+  104.17.52.141: pass (~83ms avg from Iran)
+  104.17.97.227: pass [solid] (~85ms avg from Iran)
+  104.17.99.62: pass (~86ms avg from Iran)
+  104.18.33.161: pass (~84ms avg from Iran)
+  104.18.33.228: pass (~85ms avg from Iran)
+  104.18.33.252: pass (~85ms avg from Iran)
+  104.18.33.53: pass (~82ms avg from Iran)
+  104.18.35.129: pass (~85ms avg from Iran)
+  104.18.35.24: pass (~85ms avg from Iran)
+  104.18.35.46: pass (~81ms avg from Iran)
+  104.18.35.77: pass (~84ms avg from Iran)
+  104.18.35.78: pass (~84ms avg from Iran)
+  104.18.38.133: pass (~82ms avg from Iran)
+  104.18.39.101: pass (~84ms avg from Iran)
+  104.18.39.138: pass (~84ms avg from Iran)
+  104.18.40.41: pass (~84ms avg from Iran)
+  104.18.41.128: pass (~82ms avg from Iran)
+  104.18.41.186: pass (~84ms avg from Iran)
+  104.18.41.234: pass (~82ms avg from Iran)
+  104.18.41.3: pass (~83ms avg from Iran)
+  104.18.42.147: pass [solid] (~84ms avg from Iran)
+  104.18.45.169: pass (~84ms avg from Iran)
+  104.18.45.65: pass (~86ms avg from Iran)
+  104.18.47.104: pass (~84ms avg from Iran)
+  104.18.47.129: pass (~84ms avg from Iran)
+  104.18.47.159: pass (~85ms avg from Iran)
+  104.18.47.160: pass (~85ms avg from Iran)
+  104.18.47.47: pass (~84ms avg from Iran)
+  104.19.144.150: pass [solid] (~86ms avg from Iran)
+  104.19.144.77: pass (~84ms avg from Iran)
+  104.19.146.116: pass (~86ms avg from Iran)
+  104.19.148.133: pass (~84ms avg from Iran)
+  104.19.150.187: pass (~82ms avg from Iran)
+  104.19.168.208: pass (~84ms avg from Iran)
+  104.19.17.144: pass (~85ms avg from Iran)
+  104.19.17.187: pass (~84ms avg from Iran)
+  104.19.17.77: pass (~85ms avg from Iran)
+  104.19.2.11: pass (~85ms avg from Iran)
+  104.19.2.174: pass (~80ms avg from Iran)
+  104.19.35.188: pass (~82ms avg from Iran)
+  104.19.35.30: pass (~85ms avg from Iran)
+  104.19.35.64: pass (~83ms avg from Iran)
+  104.19.39.227: pass (~86ms avg from Iran)
+  104.19.42.140: pass (~84ms avg from Iran)
+  104.19.46.217: pass (~83ms avg from Iran)
+  104.19.46.226: pass (~82ms avg from Iran)
+  104.19.46.240: pass (~85ms avg from Iran)
+  104.19.46.252: pass (~83ms avg from Iran)
+  104.19.46.28: pass (~84ms avg from Iran)
+  104.19.46.60: pass (~86ms avg from Iran)
+  104.19.48.180: pass (~83ms avg from Iran)
+  104.19.50.32: pass (~84ms avg from Iran)
+  104.19.52.79: pass (~86ms avg from Iran)
+  104.19.53.164: pass (~84ms avg from Iran)
+  104.19.55.5: pass (~84ms avg from Iran)
+  104.19.57.126: pass (~83ms avg from Iran)
+  104.19.57.209: pass (~82ms avg from Iran)
+  104.19.57.6: pass (~84ms avg from Iran)
+  104.19.57.81: pass (~86ms avg from Iran)
+  104.19.59.175: pass (~81ms avg from Iran)
+  104.19.59.203: pass (~86ms avg from Iran)
+  104.19.59.224: pass (~84ms avg from Iran)
+  104.19.59.240: pass (~82ms avg from Iran)
+  104.19.59.8: pass (~83ms avg from Iran)
+  104.20.30.109: pass [solid] (~84ms avg from Iran)
+  104.20.30.235: pass (~84ms avg from Iran)
+  104.26.2.153: pass (~84ms avg from Iran)
+  104.26.6.50: pass (~84ms avg from Iran)
+  141.101.113.235: pass (~85ms avg from Iran)
+  141.101.113.75: pass [solid] (~86ms avg from Iran)
+  162.159.138.116: pass (~85ms avg from Iran)
+  162.159.138.217: pass (~83ms avg from Iran)
+  162.159.138.31: pass (~84ms avg from Iran)
+  162.159.138.57: pass (~83ms avg from Iran)
+  162.159.152.13: pass (~85ms avg from Iran)
+  162.159.152.80: pass (~84ms avg from Iran)
+  162.159.236.240: pass [solid] (~84ms avg from Iran)
+  162.159.236.70: pass [solid] (~85ms avg from Iran)
+  172.64.146.238: pass (~87ms avg from Iran)
+  172.64.150.210: pass [solid] (~87ms avg from Iran)
+  172.64.151.206: pass (~85ms avg from Iran)
+  172.64.151.213: pass [solid] (~82ms avg from Iran)
+  172.64.153.163: pass (~87ms avg from Iran)
+  172.64.153.72: pass (~85ms avg from Iran)
+  172.64.154.122: pass (~85ms avg from Iran)
+  172.64.154.211: pass (~81ms avg from Iran)
+  172.64.154.30: pass (~85ms avg from Iran)
+  172.64.156.206: pass (~85ms avg from Iran)
+  172.64.156.228: pass (~83ms avg from Iran)
+  172.64.156.85: pass (~84ms avg from Iran)
+  172.64.229.113: pass (~87ms avg from Iran)
+  172.64.229.197: pass [solid] (~82ms avg from Iran)
+  172.64.229.227: pass (~82ms avg from Iran)
+  172.64.229.96: pass (~81ms avg from Iran)
+  172.64.67.162: pass (~86ms avg from Iran)
+  172.64.67.186: pass (~84ms avg from Iran)
+  172.64.67.24: pass (~82ms avg from Iran)
+  172.64.67.6: pass (~85ms avg from Iran)
+  172.64.83.153: pass (~84ms avg from Iran)
+  172.64.83.26: pass (~84ms avg from Iran)
+  172.64.83.89: pass (~86ms avg from Iran)
+  172.66.0.59: pass (~84ms avg from Iran)
+  172.67.154.184: pass (~75ms avg from Iran)
+  172.67.156.135: pass (~77ms avg from Iran)
+  172.67.163.128: pass (~85ms avg from Iran)
+  172.67.163.2: pass (~83ms avg from Iran)
+  172.67.163.50: pass (~86ms avg from Iran)
+  172.67.251.203: pass [solid] (~84ms avg from Iran)
+  172.67.251.233: pass [solid] (~87ms avg from Iran)
+  172.67.69.158: pass (~84ms avg from Iran)
+  172.67.74.188: pass (~87ms avg from Iran)
+  188.164.248.124: pass (~38ms avg from Iran)
+  188.164.248.136: pass (~39ms avg from Iran)
+  188.164.248.166: pass (~39ms avg from Iran)
+  188.164.248.218: pass [solid] (~39ms avg from Iran)
+  8.35.211.112: pass (~84ms avg from Iran)
+  8.35.211.116: pass (~84ms avg from Iran)
+  8.35.211.61: pass (~84ms avg from Iran)
+  8.35.211.81: pass (~84ms avg from Iran)
+  8.39.125.233: pass (~85ms avg from Iran)
+  8.39.125.65: pass [solid] (~84ms avg from Iran)
   8.39.125.92: pass [solid] (~84ms avg from Iran)
-  104.16.145.61: unknown
-  104.16.218.200: unknown
-  104.16.218.72: unknown
-  104.17.112.132: unknown
-  104.17.137.179: unknown
-  104.17.138.202: unknown
-  104.17.138.249: unknown
-  104.17.140.100: unknown
-  104.17.174.164: unknown
-  104.17.218.202: unknown
-  104.17.223.119: unknown
-  104.17.26.121: unknown
-  104.17.52.194: unknown
-  104.18.33.1: unknown
-  104.18.35.181: unknown
-  104.18.39.121: unknown
-  104.18.40.85: unknown
-  104.18.42.18: unknown
-  104.18.45.33: unknown
-  104.19.168.202: unknown
-  104.19.168.247: unknown
-  104.19.17.145: unknown
-  104.19.17.234: unknown
-  104.19.2.225: unknown
-  104.19.33.156: unknown
-  104.19.39.199: unknown
-  104.19.39.99: unknown
-  104.19.42.14: unknown
-  104.19.42.41: unknown
-  104.19.57.122: unknown
-  104.19.57.39: unknown
-  104.19.57.67: unknown
-  104.19.58.67: unknown
-  104.20.30.189: unknown
-  104.26.14.217: unknown
-  141.101.113.30: unknown
-  162.159.148.102: unknown
-  162.159.148.112: unknown
-  162.159.148.60: unknown
-  162.159.152.213: unknown
-  162.159.152.58: unknown
-  162.159.158.123: unknown
-  162.159.158.143: unknown
-  162.159.158.165: unknown
-  162.159.158.168: unknown
-  162.159.158.193: unknown
-  162.159.158.42: unknown
-  162.159.158.62: unknown
-  162.159.236.115: unknown
-  162.159.236.177: unknown
-  162.159.236.47: unknown
-  172.64.146.113: unknown
-  172.64.146.209: unknown
-  172.64.150.178: unknown
-  172.64.154.131: unknown
-  172.64.154.210: unknown
-  172.64.156.115: unknown
-  172.64.156.205: unknown
-  172.64.156.73: unknown
-  172.64.159.2: unknown
-  172.64.229.202: unknown
-  172.66.129.102: unknown
-  172.66.129.137: unknown
-  172.66.129.176: unknown
-  172.66.129.185: unknown
-  172.66.129.97: unknown
-  172.66.214.220: unknown
-  172.67.154.122: unknown
-  172.67.251.199: unknown
-  172.67.251.217: unknown
-  172.67.73.65: unknown
-  8.35.211.135: unknown
-  8.35.211.219: unknown
-  8.35.211.5: unknown
-  188.164.248.215: blocked
+  8.39.125.94: pass [solid] (~83ms avg from Iran)
+  104.16.205.115: unknown
+  104.16.218.164: unknown
+  104.16.218.93: unknown
+  104.17.121.18: unknown
+  104.17.121.69: unknown
+  104.17.123.225: unknown
+  104.17.153.229: unknown
+  104.17.169.19: unknown
+  104.17.31.242: unknown
+  104.17.50.119: unknown
+  104.18.35.225: unknown
+  104.18.41.227: unknown
+  104.18.42.117: unknown
+  104.19.2.228: unknown
+  104.19.54.218: unknown
+  141.101.113.33: unknown
+  162.159.148.103: unknown
+  162.159.152.163: unknown
+  162.159.158.150: unknown
+  162.159.158.190: unknown
+  162.159.158.228: unknown
+  162.159.158.240: unknown
+  162.159.236.103: unknown
+  162.159.236.44: unknown
+  172.64.154.214: unknown
+  172.64.156.103: unknown
+  172.64.156.46: unknown
+  172.64.229.179: unknown
+  172.64.67.58: unknown
+  172.67.154.50: unknown
+  172.67.156.221: unknown
+  172.67.251.0: unknown
+  172.67.251.232: unknown
